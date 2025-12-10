@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div id="text" >Hello World!</div>
+
+
+    <button type="button" onclick="document.getElementById('text').innerHTML= '<h1> Hello World</h1>'">Click me to see my text into h1</button>
+   
+    <button type="button" onclick="document.getElementById('text').innerHTML= '<h2> Hello World</h2>'">Click me to see my text into h2</button>
+    
+    <button type="button" onclick="document.getElementById('text').innerHTML= '<h3> Hello World</h3>'">Click me to see my text into h3</button>
+    
+    <button type="button" onclick="document.getElementById('text').innerHTML= '<h4> Hello World</h4>'">Click me to see my text into h4</button>
+    
+ <button type="button" onclick="document.getElementById('text').innerHTML= '<p> Hello World</p>'">Click me to see my text into paragraph</button>
+
+  <button type="button" onclick="italic()"> Click me to see my text into italic </button>
+
+   <button type="button" onclick="bold()">Click me to see my text into bold</button>
+<script>
+    function italic(){
+        let text =  document.getElementById('text')
+        if(text.style.fontStyle ==='italic'){
+             text.style.fontStyle = 'normal'
+        }else{
+ text.style.fontStyle = 'italic'
+        }
+    }
+
+     function bold(){
+        if(text.style.fontWeight ==='bold'){
+         text.style.fontWeight = "normal"
+        }else{
+           
+ text.style.fontWeight = 'bold'
+        }
+
+    }
+
+    
+</script>
+
+</body>
+</html>

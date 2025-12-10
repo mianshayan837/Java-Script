@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: hsl(0, 0%, 95%);
+}
+
+#calculator {
+  font-family: Arial, sans-serif;
+  background-color:#f8f9fa;
+  border-radius: 15px;
+  width: 400px;
+  overflow: hidden;
+}
+
+#display {
+  width: 100%;
+  padding: 20px;
+  font-size: 5rem;
+  text-align: left;
+  border: none;
+  background-color: #f8f9fa;
+  color: rgb(0, 0, 0);
+}
+
+#key {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 15px;
+  padding: 25px;
+  justify-content: center;
+}
+
+button {
+  width: 80px;
+    height: 47px;
+    border-radius: 9%;
+    border: none;
+    background-color: white;
+    color: black;
+    font-size: medium;
+    cursor: pointer;
+   box-shadow: 0 0px 3px 0 rgba(0, 0, 0, 0.2), 0 2px 10px 0 rgba(0, 0, 0, 0.19);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.equal{
+    background-color: #2d6bc7;
+    color: white;
+}
+
+button:hover {
+  background-color: hsl(0, 0%, 40%);
+}
+button:active {
+  background-color: hsl(0, 0%, 50%);
+}
+.operator-btn{
+    background-color: #c6c7c838;
+}
+.operator-btn:hover{
+    background-color: #c6c7c852;
+}
+.operator-btn:active{
+    background-color: #c6c7c8;
+}
+.btn-warning {
+  font-size: 1.8rem;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+.dropdown-menu{
+  background-color: hsl(0, 0%, 20%);
+ 
+ 
+}
+.dropdown-item{
+  color: white;
+  
+}
+.dropdown-item :active{
+  
+   background-color: hsl(0, 0%, 50%);
+}
